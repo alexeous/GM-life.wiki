@@ -47,3 +47,59 @@
 * >     __**TODO**__AGING__CELLS
 * APPLY - применение и сохранение настроек и выход в главное меню.
 * CANCEL - выход в главное меню без применения и сохранения настроек.
+>     __**TODO**__SCREENSHOTS
+# Документация к проекту
+## Файловая система проекта
+    .
+    │   .gitignore
+    │   .travis.yml
+    │   Makefile
+    │   README.md
+    ├───bin
+    ├───build
+    │   ├───src
+    │   └───test
+    ├───src
+    │   ├───cpp
+    │   │       event.cpp
+    │   │       init.cpp
+    │   │       logic.cpp
+    │   │       main.cpp
+    │   │       menu.cpp
+    │   │       render.cpp
+    │   │       settings.cpp
+    │   └───h
+    │           const.h
+    │           event.h
+    │           init.h
+    │           logic.h
+    │           menu.h
+    │           render.h
+    │           settings.h
+    │           struct.h
+    ├───test
+    │   │   logic.cpp
+    │   │   main.cpp
+    │   │   menu.cpp
+    │   │   render.cpp
+    │   │   settings.cpp
+    │   └───settings_files
+    │           empty_settings
+    │           working_settings
+    │
+    └───thirdparty
+        ├───include
+        │       ctest.h
+        │       graphics.h
+        ├───include_linux
+        │       ctest.h
+        │       graphics.h
+        ├───lib
+        │       libgdi32.a
+        │       libregraph.a
+        └───lib_linux
+                libregraph.a
+Папка bin содержит исполняемые файлы самой игры и выполнения тестов.
+Папка build содержит папки src и test, в которых находятся объектные файлы и файлы зависимостей соответственно самой игры и тестов.
+В папке src содержатся исходники, распределённые по папкам cpp и h - в них лежат файлы с соответствующими расширениями.
+В папке test находятся исходные файлы тестов и папка settings_files, содержащая образцы файлов настроек, которые используют тесты. Файл empty_settings - заведомо пустой файл настроек, на котором в тестах проверяется обработка неудач загрузки настроек. Файл working_settings - заведомо рабочий, исправный файл настроек, который всегда должен исправно загружаться.
