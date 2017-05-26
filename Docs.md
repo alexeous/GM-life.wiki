@@ -68,7 +68,7 @@
     ![](https://pp.userapi.com/c638630/v638630125/3a92f/gQI-ht8ug3c.jpg)
 * Включены все гены - социальности, жизнеспособности и лени:
 
-![](https://pp.userapi.com/c638630/v638630125/3a928/k-_VvxZeXHE.jpg)
+    ![](https://pp.userapi.com/c638630/v638630125/3a928/k-_VvxZeXHE.jpg)
 
 
 # Документация к проекту
